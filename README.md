@@ -12,9 +12,9 @@ Finds order, payment and courier faults in a simulated online shop, and fixes th
 ## Built with
 Python, SQLite, Streamlit, pytest
 
-## Run locally
-    pip install -r requirements.txt
-    streamlit run app.py
+## Run the API locally
+    python -m uvicorn api:app --reload
+    python send_events.py
 
 ## Limits
-Uses simulated data. Real API endpoints are the next step.
+Traffic is simulated by a script. The live demo shows sample data only.
