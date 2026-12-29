@@ -1,8 +1,20 @@
 # API Failure Detective
+**Live demo:** https://api-failure-detective-eapnsuk3sykotmn4jwusxm.streamlit.app/
 
-Finds duplicate payments, lost orders, missing shipments and renamed fields in simulated shop events, then fixes them after approval.
+Finds order, payment and courier faults in a simulated online shop, and fixes them after a person approves.
 
+## What it catches
+- Duplicate payment alerts
+- Renamed API fields
+- Lost orders
+- Missing shipments
+
+## Built with
+Python, SQLite, Streamlit, pytest
+
+## Run locally
     pip install -r requirements.txt
     streamlit run app.py
 
-Limits: simulated data only.
+## Limits
+Uses simulated data. Real API endpoints are the next step.
